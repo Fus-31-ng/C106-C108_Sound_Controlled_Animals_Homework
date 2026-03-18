@@ -1,0 +1,37 @@
+body {
+    font-family: "Roboto Condensed", sans-serif;
+    background: khaki;
+}
+
+.header_div 
+{
+    background: mintcream;
+    color: mistyrose;
+}
+
+.header_div p{
+    font-family: "Caveat", cursive;
+    color: mediumslateblue;
+    letter-spacing: 3px;
+    font-size: 14px;
+    font-weight: bolder;
+}
+
+.main_div button{
+    font-family:"Cherry Swash", serif;
+    margin-top: 40px;
+    width: 140px;
+    font-weight: Bold;
+    letter-spacing: 4px;
+}
+
+.copy_right_footer {
+   position: fixed;
+    color: royalblue;
+    bottom: 0;
+    width: 100%;
+    background-color: gold;
+    line-height: 3;
+    text-align: center;
+    text-shadow: 6px 6px 6px firebrick
+}
